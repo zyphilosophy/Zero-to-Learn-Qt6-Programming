@@ -52,3 +52,10 @@ compile_commands.json
 *creator.user*
 
 *_qmlcache.qrc
+
+*build/
+*Generated/
+*release/
+*debug/
+*.qmake.stash
+*.qmake.cache
